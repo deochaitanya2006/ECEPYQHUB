@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ECE PYQ Hub - RBU Electronics and Communication Engineering syllabus, previous-year question papers, notes and exam resources.">
+  <title>ECE PYQ Hub | RBU Electronics & Communication Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ECE PYQ Hub home">
+      <span class="brand-mark"><span>⌁</span><b>▤</b></span>
+      <span class="brand-copy">
+        <strong>ECE PYQ HUB</strong>
+        <small>Electrical &amp; Communication Engineering</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#pyqs">PYQs</a>
+      <a href="#tracks">Electives</a>
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a class="header-cta" href="#subjects">Start Learning <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> RBU · ECE · OFFICIAL CURRICULUM 2025–26</div>
+        <h1>Prepare <em>smarter.</em><br>Score <em>higher.</em></h1>
+        <p class="hero-lead">Your one-stop hub for RBU Electronics and Communication Engineering question papers, semester-wise subjects, notes, and exam-ready practice.</p>
+        <div class="short-rule"></div>
+        <p class="hero-support">Explore all 8 semesters, find your subject, and access study material in one place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pyqs">Explore PYQs <span>→</span></a>
+          <a class="button button-secondary" href="#subjects">Browse Subjects <span>↓</span></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-icon">▤</span><span><strong>8</strong><small>Semesters</small></span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-icon">▣</span><span><strong>6</strong><small>PE Groups</small></span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-icon">ϟ</span><span><strong>RBU</strong><small>2025–26 Scheme</small></span></div>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Electronics engineering illustration">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="signal-panel">
+          <div class="panel-top"><span></span><span></span><span></span><small> SIGNAL / 03</small></div>
+          <svg viewBox="0 0 420 150" role="img" aria-label="Signal waveform">
+            <path class="wave-grid" d="M0 30H420 M0 75H420 M0 120H420 M70 0V150 M140 0V150 M210 0V150 M280 0V150 M350 0V150"/>
+            <path class="wave-line" d="M0 76 C25 76 25 18 52 18 S78 132 105 132 S130 18 157 18 S183 132 210 132 S236 18 263 18 S289 132 316 132 S342 18 369 18 S394 76 420 76"/>
+          </svg>
+          <span class="panel-label">ANALOG SIGNAL</span>
+        </div>
+        <div class="paper paper-one"><span class="paper-pin"></span><b>QUESTION<br>PAPER</b><i></i><i></i><i></i><i></i><strong>2025</strong></div>
+        <div class="paper paper-two"><span class="paper-pin"></span><b>UNIT 03</b><strong>ECE</strong><i></i><i></i><i></i></div>
+        <div class="chip">
+          <div class="chip-inner"><small>RAMDEOBABA UNIVERSITY</small><strong>ECE</strong><span>PYQ HUB</span></div>
+        </div>
+        <div class="circuit circuit-a"></div><div class="circuit circuit-b"></div>
+        <div class="component resistor"><span></span></div>
+        <div class="component capacitor"><span></span></div>
+        <div class="art-caption"><span class="caption-line"></span> LEARN · PRACTISE · EXCEL</div>
+      </div>
+    </section>
+
+    <section class="subjects-section section-wrap" id="subjects">
+      <div class="section-heading">
+        <div><span class="section-kicker">RBU ECE · 2025–26 SCHEME</span><h2>Explore subjects by semester</h2></div>
+        <a href="documents/RBU-ECE-2025-26-Scheme-Syllabus.pdf" target="_blank" rel="noopener" class="text-link">Official syllabus PDF <span>↗</span></a>
+      </div>
+
+      <div class="subject-tools">
+        <label class="tool-field">
+          <span>Choose semester</span>
+          <select id="semesterBrowse">
+            <option value="3" selected>Semester III</option>
+            <option value="all">All semesters</option>
+            <option value="1">Semester I</option>
+            <option value="2">Semester II</option>
+            <option value="4">Semester IV</option>
+            <option value="5">Semester V</option>
+            <option value="6">Semester VI</option>
+            <option value="7">Semester VII</option>
+            <option value="8">Semester VIII</option>
+          </select>
+        </label>
+        <label class="tool-field search-field">
+          <span>Search a subject</span>
+          <input type="search" id="subjectSearch" placeholder="e.g. Signals, VLSI, IoT...">
+        </label>
+        <div class="result-count" id="subjectCount" aria-live="polite">Loading subjects...</div>
+      </div>
+
+      <div class="subject-grid" id="subjectGrid"></div>
+      <p class="curriculum-note">Course names, codes, semester placement, and elective choices are based on the RBU ECE Programme Scheme &amp; Syllabi, effective from Academic Year 2025–26. Open Elective and MDM titles depend on the student's selected course/track. Note: the Semester VIII summary table (printed page 11) labels its elective slots PE6/PE7, while the dedicated elective list (printed page 15) and syllabus section identify the groups as PE5/PE6; this directory follows the dedicated elective list.</p>
+    </section>
+
+    <section class="quick-section section-wrap" id="pyqs">
+      <div class="quick-card pyq-card">
+        <div class="pyq-intro"><span class="section-kicker">QUESTION PAPER LIBRARY</span><h2>Find your previous-year papers</h2><p>Browse 37 archived papers across four current Semester III subjects, organised by exam year and Summer/Winter session.</p></div>
+        <div class="quick-controls pyq-controls">
+          <label for="pyqSemester">Semester</label>
+          <select id="pyqSemester">
+            <option value="1">Semester I</option><option value="2">Semester II</option>
+            <option value="3" selected>Semester III</option><option value="4">Semester IV</option>
+            <option value="5">Semester V</option><option value="6">Semester VI</option>
+            <option value="7">Semester VII</option><option value="8">Semester VIII</option>
+          </select>
+          <label for="pyqSubject">Subject</label>
+          <select id="pyqSubject"><option value="">Choose a subject</option></select>
+          <label for="pyqYear">Year</label>
+          <select id="pyqYear"><option value="all">All years</option></select>
+          <button class="button button-primary" id="findPapers">Find papers <span>→</span></button>
+        </div>
+        <p class="selection-message" id="selectionMessage" aria-live="polite">Choose a semester and subject to check available PDFs.</p>
+      </div>
+      <div class="paper-list" id="paperList"></div>
+      <p class="curriculum-note pyq-source-note">These PDFs are grouped under Semester III according to the current RBU ECE 2025–26 scheme. Some older source papers retain their original semester labels (such as IV, V or VI); those labels are shown on the paper card where available.</p>
+    </section>
+
+    <section class="tracks-section section-wrap" id="tracks">
+      <div class="section-heading">
+        <div><span class="section-kicker">SPECIALISATION OPTIONS</span><h2>Programme electives &amp; pathways</h2></div>
+      </div>
+      <div class="tracks-grid" id="electiveGrid"></div>
+      <div class="advanced-paths" id="advancedTracks">
+        <h3>Honours, Honours with Research &amp; Minor</h3>
+        <div class="path-grid">
+          <div class="path-card"><strong>Honours</strong><p>III · 25EE05HT0301 Communication System Analysis<br>IV · 25EE05HT0401 Multimedia Networks<br>V · 25EE05HT0501 Advanced Digital Communication<br>VI · 25EE05HT0601 Millimeter Wave Communication<br>VII · 25EE05HP0701 Project</p></div>
+          <div class="path-card"><strong>Honours with Research</strong><p>VII · 25EE05HT0701 Research Methodology<br>VII · 25EE05HP0702 Research Project Phase – I<br>VIII · 25EE05HP0801 Research Project Phase – II</p></div>
+          <div class="path-card"><strong>ECE Minor</strong><p>III · 25EE05MT0301 Fundamentals of Communication Engineering<br>IV · 25EE05MT0401 Sensors for Intelligent Instrumentation<br>V · 25EE05MT0501 IoT for Industrial Application<br>VI · 25EE05MT0601 Future Generation Networks<br>VII · 25EE05MP0701 Project</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lower-links section-wrap" id="resources">
+      <a class="lower-card" href="documents/RBU-ECE-2025-26-Scheme-Syllabus.pdf" target="_blank" rel="noopener"><span class="lower-icon">▤</span><span><strong>Complete RBU ECE Syllabus</strong><small>Open the official 2025–26 scheme and syllabus PDF</small></span><span>↗</span></a>
+      <a class="lower-card" href="#pyqs"><span class="lower-icon">✎</span><span><strong>Previous-Year Papers</strong><small>Semester- and subject-wise question paper library</small></span><span>↗</span></a>
+      <a class="lower-card" href="#subjects"><span class="lower-icon">◷</span><span><strong>Subject Directory</strong><small>Browse regular subjects and elective options</small></span><span>↗</span></a>
+    </section>
+  </main>
+
+  <footer id="about"><span>© 2026 ECE PYQ HUB</span><span>Made for RBU ECE students, by ECE students.</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
